@@ -1147,6 +1147,8 @@ public class GeoAddress {
 
     /**
      * Indicates latitude information.
+     * A positive value indicates north latitude,
+     * and a negative value indicates south latitude.
      */
     @!APILevel[
         since: "26.1.0",
@@ -1162,6 +1164,8 @@ public class GeoAddress {
     }
     /**
      * Indicates longitude information.
+     * A positive value indicates east longitude,
+     * and a negative value indicates west longitude.
      */
     @!APILevel[
         since: "26.1.0",
@@ -1177,6 +1181,7 @@ public class GeoAddress {
     }
     /**
      * Indicates language used for the location description.
+     * zh indicates Chinese, and en indicates English.
      */
     @!APILevel[
         since: "26.1.0",
